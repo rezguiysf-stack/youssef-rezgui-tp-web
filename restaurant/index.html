@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Le Jasmin — Restaurant</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+<header><a class="logo" href="#accueil">Le Jasmin<span>.</span></a><button id="menuButton" class="menu-button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button><nav id="mainNav"><ul><li><a href="#accueil">Accueil</a></li><li><a href="#carte">La carte</a></li><li><a href="#apropos">À propos</a></li><li><a href="#reservation">Réservation</a></li></ul></nav></header>
+<main>
+<section class="hero" id="accueil"><div><p class="eyebrow">Cuisine tunisienne & méditerranéenne</p><h1>Le goût des bons moments.</h1><p class="lead">Bienvenue au Jasmin, un restaurant convivial où les saveurs et le partage sont à l'honneur.</p><a class="button" href="#reservation">Réserver une table</a></div><div class="food-art" role="img" aria-label="Illustration décorative d'un plat méditerranéen">🍽️</div></section>
+<section id="carte"><p class="eyebrow">Notre sélection</p><h2>La carte</h2><div class="grid">
+<article class="card dish"><img class="dish-image" src="images/salade.svg" alt="Illustration d’une salade tunisienne"><h3>Salade tunisienne</h3><p>Tomates, concombre, oignon, thon et olives.</p><strong>12 DT</strong></article>
+<article class="card dish"><img class="dish-image" src="images/pates.svg" alt="Illustration de pâtes maison"><h3>Pâtes maison</h3><p>Pâtes, sauce tomate et herbes fraîches.</p><strong>18 DT</strong></article>
+<article class="card dish"><img class="dish-image" src="images/poulet.svg" alt="Illustration de poulet grillé"><h3>Poulet grillé</h3><p>Poulet mariné, légumes et accompagnement.</p><strong>24 DT</strong></article>
+<article class="card dish"><img class="dish-image" src="images/couscous.svg" alt="Illustration de couscous"><h3>Couscous du jour</h3><p>Semoule, légumes et sauce traditionnelle.</p><strong>22 DT</strong></article>
+<article class="card dish"><img class="dish-image" src="images/gateau.svg" alt="Illustration de gâteau maison"><h3>Gâteau maison</h3><p>Une douceur préparée sur place.</p><strong>8 DT</strong></article>
+<article class="card dish"><img class="dish-image" src="images/citronnade.svg" alt="Illustration de citronnade"><h3>Citronnade</h3><p>Citron frais et menthe.</p><strong>5 DT</strong></article>
+</div></section>
+<section id="apropos" class="about"><p class="eyebrow">Notre histoire</p><h2>Un lieu de partage</h2><p>Le Jasmin est un restaurant imaginaire inspiré de l'accueil tunisien. Nous proposons une carte simple, des recettes généreuses et une ambiance chaleureuse pour les repas en famille ou entre amis.</p></section>
+<section id="reservation"><p class="eyebrow">Votre table vous attend</p><h2>Réservation</h2><form id="bookingForm" class="panel"><label for="clientName">Nom complet</label><input id="clientName" type="text" placeholder="Votre nom" required><label for="bookingDate">Date</label><input id="bookingDate" type="date" required><label for="guests">Nombre de personnes</label><input id="guests" type="number" min="1" max="20" value="2" required><p id="bookingMessage" aria-live="polite"></p><button class="button" type="submit">Confirmer la demande</button></form></section>
+</main><footer><p>Le Jasmin · 12 avenue de la République, La Manouba</p><p>Horaires : tous les jours, 11h00–22h00 · Tél. : +216 70 111 222</p></footer>
+</body></html>

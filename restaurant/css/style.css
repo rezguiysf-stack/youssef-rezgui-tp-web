@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+:root{--primary:#b86b35;--dark:#192235;--muted:#68738a;--bg:#f5f6fb;--line:#e4e7f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--dark);font-family:'DM Sans',sans-serif;line-height:1.6}img{max-width:100%;display:block}a{color:inherit;text-decoration:none}a:hover{color:var(--primary)}button{font:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:15px 7%;background:#ffffffed;border-bottom:1px solid var(--line);backdrop-filter:blur(10px)}
+.logo{font:700 1.45rem 'Space Grotesk';color:var(--dark)}.logo span{color:var(--primary)}nav ul{display:flex;gap:20px;list-style:none;padding:0;margin:0}nav a{font-weight:700;font-size:.92rem}
+main{width:min(1100px,88%);margin:auto}section{padding:65px 0}.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:75px 0}.eyebrow{color:var(--primary);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.15}h1{font-size:clamp(2.5rem,6vw,4.5rem);margin:12px 0}h2{font-size:2rem}p{color:var(--muted)}.lead{font-size:1.12rem;max-width:650px}
+.button{display:inline-block;border:0;border-radius:9px;background:var(--primary);color:white;padding:12px 19px;font-weight:700}.button:hover{color:white;transform:translateY(-2px)}
+.panel,.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+footer{margin-top:35px;padding:30px 7%;background:var(--dark);color:white}footer p{color:#c6ccda}
+input,textarea,select{font:inherit;padding:11px;border:1px solid #ccd2df;border-radius:8px;width:100%}label{font-weight:700;font-size:.92rem}
+@media(max-width:768px){header{flex-wrap:wrap;gap:12px}nav{width:100%;overflow-x:auto}nav ul{gap:15px}.hero{grid-template-columns:1fr;padding:50px 0}.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){main{width:90%}.grid{grid-template-columns:1fr}section{padding:45px 0}header{padding:14px 5%}nav ul{font-size:.82rem}}
+
+header{background:#fffaf4}.logo span{color:var(--primary)}.hero{background:#fff8ef;border-radius:0 0 24px 24px;padding-left:5%;padding-right:5%}.food-art{display:grid;place-items:center;min-height:280px;border-radius:24px;background:radial-gradient(circle at 50% 45%,#f8d8a8,#e9a96d);font-size:8rem}
+.dish{transition:transform .25s,box-shadow .25s}.dish:hover{transform:translateY(-6px);box-shadow:0 15px 35px #38220f18}.dish-image{width:100%;height:145px;object-fit:cover;border-radius:11px;margin-bottom:15px}.dish strong{color:var(--primary)}.about{padding:40px;background:#fff8ef;border-radius:18px}
+form{display:grid;gap:10px;max-width:600px}.menu-button{display:none;background:var(--primary);color:white;border:0;border-radius:8px;padding:8px 12px}
+@media(max-width:768px){.menu-button{display:block}header nav{display:none}header nav.open{display:block;width:100%}header nav ul{flex-direction:column;padding:15px 0}}

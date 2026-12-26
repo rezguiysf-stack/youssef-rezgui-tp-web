@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Pierre–Feuille–Ciseaux</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body><header><a class="logo" href="index.html">Joue<span>!</span></a><p>Pierre · Feuille · Ciseaux</p></header>
+<main><section class="game"><p class="eyebrow">Défi contre l'ordinateur</p><h1>Pierre–Feuille–Ciseaux</h1><p class="lead">Choisissez votre coup. Le premier à 5 points gagne la partie.</p>
+<div class="scoreboard"><article><span>Vous</span><strong id="playerScore">0</strong></article><article><span>Ordinateur</span><strong id="computerScore">0</strong></article></div>
+<h2>Faites votre choix</h2><div class="choices"><button class="choice" data-choice="pierre"><span>✊</span>Pierre</button><button class="choice" data-choice="feuille"><span>✋</span>Feuille</button><button class="choice" data-choice="ciseaux"><span>✌️</span>Ciseaux</button></div>
+<div class="round-result" aria-live="polite"><p id="versus">Vous : — | Ordinateur : —</p><h2 id="resultMessage">À vous de jouer !</h2></div>
+<button id="resetButton" class="button">Rejouer / Réinitialiser</button>
+<section class="history"><h2>Historique des manches</h2><ol id="historyList"></ol></section></section></main>
+<footer><p>Jeu réalisé en JavaScript — amusez-vous bien !</p></footer></body></html>

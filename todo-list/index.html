@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Ma To-Do List</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body><header><a class="logo" href="index.html">Task<span>ly.</span></a><p>Organisez votre journée simplement</p></header>
+<main><section class="todo-app"><p class="eyebrow">Ma productivité</p><h1>Mes tâches</h1><p class="lead">Ajoutez une tâche, cochez-la lorsqu'elle est terminée. Vos tâches restent sauvegardées après le rechargement.</p>
+<form id="taskForm"><label class="visually-hidden" for="taskInput">Nouvelle tâche</label><input id="taskInput" type="text" placeholder="Ex. Réviser JavaScript..." autocomplete="off"><button class="button" type="submit">Ajouter</button></form>
+<p id="remainingCount" aria-live="polite">0 tâche restante</p><div class="filters"><button class="filter active" data-filter="all">Toutes</button><button class="filter" data-filter="active">Actives</button><button class="filter" data-filter="done">Terminées</button></div>
+<ul id="taskList" class="task-list"></ul><p id="emptyMessage">Aucune tâche pour le moment. Ajoutez votre première tâche !</p></section></main>
+<footer><p>Les tâches sont enregistrées dans le navigateur avec localStorage.</p></footer></body></html>

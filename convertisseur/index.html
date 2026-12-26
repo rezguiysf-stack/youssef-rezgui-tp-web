@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Convertisseur d'unités</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body><header><a class="logo" href="index.html">Convert<span>+</span></a><p>Des conversions simples et rapides</p></header>
+<main><section class="converter"><p class="eyebrow">Outil pratique</p><h1>Convertisseur d'unités</h1><p class="lead">Convertissez des longueurs, des masses et des températures.</p>
+<label for="category">Catégorie</label><select id="category"><option value="length">Longueur</option><option value="mass">Masse</option><option value="temperature">Température</option></select>
+<label for="value">Valeur à convertir</label><input id="value" type="number" step="any" placeholder="Saisir une valeur">
+<div class="unit-row"><div><label for="fromUnit">Unité de départ</label><select id="fromUnit"></select></div><button id="swapButton" class="swap" type="button" aria-label="Inverser les unités">⇄</button><div><label for="toUnit">Unité d'arrivée</label><select id="toUnit"></select></div></div>
+<button id="convertButton" class="button" type="button">Convertir</button><div class="result" aria-live="polite"><p>Résultat</p><strong id="result">—</strong></div><p id="errorMessage" role="alert"></p></section></main>
+<footer><p>Convertisseur pédagogique — HTML, CSS et JavaScript.</p></footer></body></html>
